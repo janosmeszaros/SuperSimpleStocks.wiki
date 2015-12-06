@@ -17,3 +17,11 @@ Besides the built in ones, the followings have been added:
 * trade list - Print all recorded trades
 
 There are commands which are not require parameters, like `index` or `stock list` while others do. You can find out more for the given command with the `help _commandName_` command.
+
+### Examples
+* Trade booking. The format of the timestamp is: yyyy-MM-ddTHH:mm:ss
+    * trade add --stockName POP --price 12.3 --quantity 12 --direction SELL --timestamp 2015-12-06T14:54:12
+* Stock price calculation:
+    * stock price --stockName POP
+* Dividend yield calculation:
+    * stock yield --stockName POP --price 1.23

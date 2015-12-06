@@ -8,7 +8,7 @@ has been run the application could be started with
 ## Commands
 After the application has been started and the prompt is displayed you could use the `help` command to list all of the available commands.
 Besides the built in ones, the followings have been added:
-* index - Print all share index!
+* index - Calculate the index for all of the shares!
 * stock list - Print all of the available stocks
 * stock price - Calculate price for the given stock
 * stock ratio - Calculate P/E ratio for the given stock on the given price

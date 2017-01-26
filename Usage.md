@@ -16,7 +16,7 @@ Besides the built in ones, the followings have been added:
 * trade add - Add the specified trade!
 * trade list - Print all recorded trades
 
-There are commands which are not require parameters, like `index` or `stock list` while others do. You can find out more for the given command with the `help _commandName_` command.
+There are commands which do not require parameters, like `index` or `stock list` while others do. You can find out more for the given command with the `help _commandName_` command.
 
 ### Examples
 * Trade booking. The format of the timestamp is: yyyy-MM-ddTHH:mm:ss
